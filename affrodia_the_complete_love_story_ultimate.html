@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#2a1b20">
+<title>Affrodia — The Beautiful Accident That Became My Forever</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=DM+Sans:wght@300;400;500;600&display=swap');
+:root{--ink:#281b20;--wine:#50313b;--rose:#c98989;--blush:#efd2c8;--paper:#f6eee5;--paper2:#e9d9cc;--gold:#c5a078;--text:#f7eee8;--muted:#d7c6bf}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:65px}body{margin:0;background:var(--ink);color:var(--text);font-family:'DM Sans',sans-serif;font-weight:300;overflow-x:hidden}
+h1,h2,h3,h4{font-family:'Cormorant Garamond',serif;font-weight:400;line-height:.98;margin:0}h1{font-size:clamp(65px,10vw,145px)}h2{font-size:clamp(48px,7vw,88px)}h3{font-size:clamp(34px,4.5vw,55px)}p{font-size:clamp(15px,1.4vw,18px);line-height:1.95;color:#e6d8d1;margin:0 0 17px;max-width:680px}em{color:#e9bcb0;font-weight:400}
+a{color:inherit;text-decoration:none}button{font:inherit;cursor:pointer}
+.nav{height:58px;position:fixed;top:0;left:0;right:0;z-index:20;display:flex;align-items:center;justify-content:space-between;padding:0 5vw;background:#24171dcc;backdrop-filter:blur(14px);border-bottom:1px solid #fff1}
+.navbrand{font-family:'Cormorant Garamond',serif;font-size:22px;letter-spacing:.04em}.navbrand span{color:#e4b9a9}.navlinks{display:flex;gap:22px;font-size:9px;letter-spacing:.17em;text-transform:uppercase;color:#e4d3cb}.navlinks a:hover{color:#e9bcb0}
+.progress{position:fixed;top:57px;left:0;height:2px;width:0;background:#e4b49f;z-index:22;transition:width .1s}
+section{position:relative;padding:120px 7vw;overflow:hidden;min-height:80vh;display:flex;align-items:center}
+.inner{width:min(1080px,100%);margin:auto;position:relative;z-index:2}.eyebrow{font-size:10px;letter-spacing:.28em;text-transform:uppercase;color:#e3b6a7;margin-bottom:25px}
+.center{text-align:center}.center p{margin-left:auto;margin-right:auto}
+.btn{display:inline-flex;align-items:center;gap:13px;border:1px solid #e7c5b5;padding:15px 23px;color:#fff3ec;background:#ffffff0c;text-transform:uppercase;letter-spacing:.16em;font-size:9px;transition:.3s}.btn:hover{background:#eac3b21c;transform:translateY(-2px)}.btn.filled{background:#e3b8a8;color:#3a252b;border-color:#e3b8a8}
+#hero{min-height:100svh;padding:115px 7vw 80px;text-align:center;background:radial-gradient(ellipse at 50% 70%,#825361 0,#4c303d 35%,#251921 78%);isolation:isolate}
+#hero:before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,#21151a88,transparent 40%,#20141b88);z-index:-1}
+.hero-arch{position:absolute;bottom:-16%;left:50%;transform:translateX(-50%);height:92%;width:min(82vw,800px);border:1px solid #e8c7ad55;border-bottom:0;border-radius:50% 50% 0 0;box-shadow:inset 0 0 90px #f4cdb11a,0 0 100px #e5b6a51a}
+.hero-arch:before,.hero-arch:after{content:"";position:absolute;border:1px solid #e8c7ad2c;border-bottom:0;border-radius:50% 50% 0 0;inset:18px}.hero-arch:after{inset:40px}
+.hero-copy{position:relative;z-index:2;max-width:950px;margin:auto}.hero-copy p{max-width:570px;margin:25px auto 32px}
+.hero-flower{position:absolute;font-size:clamp(26px,5vw,60px);filter:drop-shadow(0 10px 18px #0005);animation:float 7s ease-in-out infinite;z-index:2}.hf1{top:18%;left:9%}.hf2{top:21%;right:10%;animation-delay:-2s}.hf3{bottom:13%;left:17%;animation-delay:-4s}.hf4{bottom:11%;right:16%;animation-delay:-1s}
+@keyframes float{50%{transform:translateY(-16px) rotate(8deg)}}
+.petals{position:fixed;inset:0;pointer-events:none;z-index:15;overflow:hidden}.petal{position:absolute;top:-8vh;width:11px;height:17px;border-radius:100% 0 100% 0;background:linear-gradient(135deg,#f1c6bd,#a85f72);opacity:.55;animation:fall linear infinite}@keyframes fall{to{transform:translate(9vw,115vh) rotate(650deg)}}
+#dedication{background:linear-gradient(135deg,#291b23,#593644 55%,#2b1b24)}#dedication:after{content:"❀";position:absolute;right:5%;top:8%;font-size:clamp(180px,30vw,390px);color:#e8bba011}
+.quote{font-family:'Cormorant Garamond',serif;font-size:clamp(25px,3.2vw,42px);font-style:italic;line-height:1.45;color:#efcabc;max-width:800px;margin:30px auto}
+#before{background:linear-gradient(120deg,#f5e9dc,#e5c9bc);color:#4c3038}#before p{color:#684b50}#before .eyebrow{color:#9f6470}#before em{color:#a65d6e}
+.split{display:grid;grid-template-columns:1fr .9fr;gap:7vw;align-items:center}
+.photo{position:relative;padding:13px;background:#fffaf3;box-shadow:0 22px 60px #38232b35;transform:rotate(1deg);color:#75535a;cursor:pointer}
+.photo img{display:block;width:100%;height:440px;object-fit:cover}.photo .placeholder{height:440px;background:linear-gradient(145deg,#d9b9ab,#966572);display:flex;align-items:center;justify-content:center;text-align:center;padding:25px;font-family:'Cormorant Garamond',serif;font-size:29px;color:#fff1e8}
+.photo small{display:block;text-align:center;padding:12px 3px 2px;font-size:9px;letter-spacing:.16em;text-transform:uppercase}
+.caption{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:18px;color:#8c5966;text-align:center;margin-top:14px}
+#turning{background:#f1e2d7;color:#4c3038}#turning p{color:#684b50}#turning .eyebrow{color:#9f6470}#turning em{color:#a65d6e}
+.timeline{margin-top:45px;position:relative}.timeline:before{content:"";position:absolute;left:17px;top:8px;bottom:8px;width:1px;background:#c69b91}
+.moment{display:grid;grid-template-columns:36px 1fr;gap:25px;margin:0 0 28px;position:relative}.dot{width:9px;height:9px;border-radius:50%;background:#a85f72;margin:8px 0 0 13px;box-shadow:0 0 0 6px #a85f7218}.momentbox{border-bottom:1px solid #9b6a702b;padding:0 0 22px}.moment .date{font-size:9px;letter-spacing:.2em;text-transform:uppercase;color:#a56c75}.moment h3{font-size:37px;margin:8px 0}.moment p{font-size:15px;margin:0}
+#gallery{background:linear-gradient(150deg,#30202a,#5a3544 58%,#291a23)}.gallery{display:grid;grid-template-columns:1fr 1fr 1fr;gap:15px;margin-top:42px}.gallery .photo{transform:none}.gallery .photo .placeholder,.gallery .photo img{height:300px}.gallery .photo:nth-child(2){transform:translateY(25px) rotate(-1deg)}.gallery .photo:nth-child(3){transform:translateY(50px) rotate(1deg)}
+#poetry{background:radial-gradient(ellipse at 50% 40%,#744857,#2e1d28 68%)}.poem-grid{display:grid;grid-template-columns:1fr 1fr;gap:24px;margin-top:45px}.poem-card{border:1px solid #e8c3ad3d;background:#ffffff08;padding:30px}.poem-card .label{font-size:9px;letter-spacing:.22em;color:#dcae9e;text-transform:uppercase}.poem-card .verse{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:clamp(23px,2.6vw,34px);line-height:1.5;color:#f0d1c5;margin-top:20px}
+#garden{background:linear-gradient(180deg,#f2dfd2,#dcb9b2 65%,#986574);color:#4d3038;text-align:center}#garden p{color:#694b53}#garden .eyebrow{color:#9c5e6a}.flowerline{font-size:clamp(42px,7vw,88px);letter-spacing:.1em;margin:25px 0;filter:drop-shadow(0 10px 15px #7b4d5425)}
+#letter{background:radial-gradient(ellipse at 50% 50%,#704655,#2c1b25 72%)}.paper{max-width:820px;margin:auto;background:#f7ecdf;color:#573943;padding:clamp(30px,6vw,70px);box-shadow:0 30px 100px #0006;position:relative}.paper:before{content:"";position:absolute;inset:13px;border:1px solid #bd8d7d66;pointer-events:none}.paper .eyebrow{color:#a36872}.paper h2{color:#573943}.paper p{color:#674c52;font-family:'Cormorant Garamond',serif;font-size:clamp(19px,2.1vw,24px);line-height:1.68;max-width:none}.signature{font-family:'Cormorant Garamond',serif;font-size:38px;font-style:italic;color:#a45d6c;margin-top:22px}
+#promise{background:linear-gradient(145deg,#f1dfd3,#d5b3ac);color:#4c3038;text-align:center}#promise p{color:#684b50}#promise .eyebrow{color:#9f6470}.wedding-date{font-family:'Cormorant Garamond',serif;font-size:clamp(55px,9vw,112px);line-height:1;color:#9c5b6a;margin:25px 0 8px}.wedding-time{font-size:11px;letter-spacing:.3em;color:#93606b}
+#future{background:radial-gradient(ellipse at 50% 40%,#774858,#291a23 72%);text-align:center;min-height:100vh}
+footer{background:#1c1218;color:#bda7a0;text-align:center;padding:25px;font-size:9px;letter-spacing:.18em}
+
+/* THE SECOND EDITION — richer storybook details */
+:root{--petal:#f3cfc5;--deep:#21151c}
+section:not(#hero){position:relative}
+section:not(#hero):before{content:"✧";position:absolute;top:35px;left:5vw;color:#e8c2ad55;font-size:25px}
+.section-kicker{display:inline-flex;align-items:center;gap:12px;font-size:9px;letter-spacing:.25em;text-transform:uppercase;color:#d9aa9e;margin-bottom:22px}
+.section-kicker:before,.section-kicker:after{content:"";width:34px;height:1px;background:currentColor;opacity:.65}
+.storybook{background:linear-gradient(135deg,#f8eee4,#e8cfc3 55%,#d8b4ad);color:#50343b}
+.storybook p{color:#70535a}
+.storybook .eyebrow{color:#a56872}
+.chapter-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px;margin-top:42px}
+.chapter{padding:28px 30px;border:1px solid #a66e7533;background:#fff9f2a8;box-shadow:0 16px 40px #57313a10;position:relative}
+.chapter:after{content:"❀";position:absolute;right:18px;top:12px;color:#b77a7d66;font-size:22px}
+.chapter .num{font-size:9px;letter-spacing:.2em;color:#a56872}
+.chapter h3{font-size:34px;margin:12px 0;color:#573943}
+.chapter p{font-size:15px;margin:0}
+.poem-card{position:relative;overflow:hidden;transition:transform .35s,background .35s}
+.poem-card:hover{transform:translateY(-5px);background:#ffffff12}
+.poem-card:after{content:"❦";position:absolute;right:15px;bottom:2px;font-size:50px;color:#e7b9a014}
+.poem-card .verse{white-space:normal}
+#surprise{background:radial-gradient(ellipse at 50% 30%,#875365,#2a1a24 72%);text-align:center;min-height:90vh}
+.surprise-seal{width:112px;height:112px;border:1px solid #edc5b5;border-radius:50%;display:grid;place-items:center;margin:30px auto;font-size:43px;background:#ffffff09;box-shadow:0 0 0 10px #edc5b50b,0 0 55px #edc5b522}
+.reveal-note{max-width:720px;margin:25px auto 0;padding:clamp(25px,5vw,55px);background:#f7ecdf;color:#573943;border:1px solid #d7b4a4;box-shadow:0 25px 80px #0005;display:none;text-align:left}
+.reveal-note.open{display:block;animation:noteIn .8s cubic-bezier(.2,.8,.2,1) both}
+@keyframes noteIn{from{opacity:0;transform:translateY(22px) scale(.98)}to{opacity:1;transform:none}}
+.reveal-note p{color:#674c52;font-family:'Cormorant Garamond',serif;font-size:clamp(19px,2.2vw,25px);line-height:1.7;max-width:none}
+.reveal-note h3{color:#9c5b6a;margin-bottom:20px}
+.laugh-line{font-family:'Cormorant Garamond',serif;font-size:clamp(24px,3vw,37px);font-style:italic;line-height:1.5;color:#f0d1c5;margin:25px auto;max-width:760px}
+.promise-list{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:38px}
+.promise-item{border:1px solid #e8c3ad55;padding:22px 16px;background:#ffffff08}
+.promise-item b{display:block;font-family:'Cormorant Garamond',serif;font-size:25px;color:#f0c9b8;margin-bottom:8px;font-weight:400}
+.promise-item span{font-size:13px;line-height:1.7;color:#e6d8d1}
+#finale{background:linear-gradient(145deg,#f4e4d9,#d9b8b0);color:#4c3038;text-align:center;min-height:75vh}
+#finale p{color:#684b50}
+.ornament{color:#b47a7c;font-size:28px;letter-spacing:.4em;margin:25px 0}
+@media(max-width:760px){.chapter-grid{grid-template-columns:1fr}.promise-list{grid-template-columns:1fr}.chapter{padding:24px}.navlinks a:nth-child(3){display:none}
+.nav{padding:0 15px}.navlinks{gap:11px;font-size:8px}.navlinks a:nth-child(2),.navlinks a:nth-child(4){display:none}section{padding:95px 7vw;min-height:auto}.split{grid-template-columns:1fr}.photo img,.photo .placeholder{height:330px}.gallery{grid-template-columns:1fr 1fr}.gallery .photo .placeholder,.gallery .photo img{height:230px}.gallery .photo:nth-child(3){display:none}.poem-grid{grid-template-columns:1fr}.hero-arch{height:75%;width:94vw}.hf1{left:3%}.hf2{right:3%}.moment h3{font-size:32px}}
+</style>
+</head>
+<body>
+<div class="progress" id="progress"></div><div class="petals" id="petals"></div>
+<nav class="nav"><div class="navbrand">Ajay <span>♡</span> Affrodia</div><div class="navlinks"><a href="#dedication">For you</a><a href="#before">Beginning</a><a href="#turning">Our story</a><a href="#letter">My letter</a><a href="#chapters">Chapters</a><a href="#poetry">Poems</a><a href="#surprise">Surprise</a></div></nav>
+<section id="hero">
+ <div class="hero-arch"></div><span class="hero-flower hf1">🌹</span><span class="hero-flower hf2">🌸</span><span class="hero-flower hf3">🪷</span><span class="hero-flower hf4">🌷</span>
+ <div class="hero-copy"><div class="eyebrow">A little world made only for you</div><h1>My dearest<br><em>Affrodia.</em></h1><p>Somewhere between Nepal and India, between a random hello and a thousand conversations, I found someone who made my world feel softer, warmer, and more beautiful.</p><a class="btn filled" href="#dedication">Come, let me tell you something ♡</a><div style="margin-top:65px;font-size:9px;letter-spacing:.25em;color:#e1b9aa">A LOVE STORY · TOLD BY AJAY</div></div>
+</section>
+<section id="dedication"><div class="inner center"><div class="eyebrow">A dedication before every chapter</div><h2>For the girl who became<br><em>my favourite feeling.</em></h2><p>Affrodia, if I could, I would gather every rose that has ever bloomed, every beautiful sunset, every soft morning, and every star that has ever watched over a dream — and place them all around you.</p><p>Not because flowers or stars could ever be enough for you, but because I wish you could see yourself for one moment through my eyes. Maybe then you would understand why I feel so lucky that out of all the people in this world, life somehow brought me to you.</p><div class="quote">“Tum meri zindagi mein bas aayi nahi,<br>tumne meri zindagi ka ehsaas badal diya.”</div><p>So take your time here, my love. Every page is a little reminder: you are cherished, you are precious, and you are loved more than these words can properly say.</p></div></section>
+<section id="before"><div class="inner split"><div><div class="eyebrow">Chapter one · Before our first hello</div><h2>There was a life<br>before <em>you.</em></h2><p>There was a boy in Nepal. He had studied in Canada, and then, for reasons life had its own way of deciding, he returned to Nepal. He had been through painful experiences. Some things from the past had left their mark, and he was learning to carry on without letting every old hurt define him.</p><p>He was single. He wasn't living inside a fairytale or waiting for some perfect love story to arrive. He was just moving through ordinary days, with his own thoughts, memories, and hopes that he didn't always share with anyone.</p><p>And somewhere in the middle of all those ordinary days, life quietly prepared one unexpected meeting.</p><div class="quote" style="color:#a45e70">“Kabhi kabhi dil thak jaata hai,<br>par umeed kahin chup kar zinda rehti hai…<br>phir koi milta hai, aur khamoshi mein bhi<br>ek nayi si roshni jagti hai.”</div></div><div><div class="photo" id="ajayPhoto"><div class="placeholder">Add a photo of Ajay<br><span style="font-size:15px">Tap this frame to choose a picture</span></div><small>Before the story changed · Ajay</small></div><div class="caption">The boy who didn't know what was waiting for him.</div></div></div></section>
+<section id="turning"><div class="inner"><div class="eyebrow">Chapter two · How a stranger became my person</div><h2>One small moment.<br><em>A whole new world.</em></h2><p>It wasn't a grand plan. It wasn't a carefully arranged meeting. It began with an advertisement for an app called Random Chat. Ajay saw it, installed the app, and started looking for people to talk to.</p><div class="timeline">
+<div class="moment"><div class="dot"></div><div class="momentbox"><div class="date">The unexpected beginning</div><h3>One advertisement</h3><p>A simple ad caught his attention. He downloaded Random Chat without knowing that this little decision would one day become part of the story he would tell with a smile.</p></div></div>
+<div class="moment"><div class="dot"></div><div class="momentbox"><div class="date">The first conversation</div><h3>A girl from India</h3><p>While searching for people, he found you. You were from India; he was in Nepal. You were strangers, and at first you talked just like two people who had happened to meet online. But the conversations felt good, and that was enough to make him want another one.</p></div></div>
+<div class="moment"><div class="dot"></div><div class="momentbox"><div class="date">A few days later</div><h3>“Can I have your WhatsApp?”</h3><p>After a few days, Ajay asked for your WhatsApp number. The conversation moved from one app to another, and suddenly there was a more familiar place for your messages to meet.</p></div></div>
+<div class="moment"><div class="dot"></div><div class="momentbox"><div class="date">After one week</div><h3>The courage to ask</h3><p>After a week of talking, Ajay proposed to you. The feeling that had been growing quietly finally found its words. You became a couple — no longer just two strangers who had met by chance.</p></div></div>
+<div class="moment"><div class="dot"></div><div class="momentbox"><div class="date">The distance got a little smaller</div><h3>Messages, calls, video calls</h3><p>Your messages became audio calls. Your voices became familiar. Then came video calls — seeing each other's expressions and smiles, even when you couldn't be in the same room.</p></div></div>
+<div class="moment"><div class="dot"></div><div class="momentbox"><div class="date">The little everyday rituals</div><h3>Good morning, good night</h3><p>You became part of the beginning and ending of each other's days. A good morning could brighten an ordinary day; a good night could make a long distance feel a little less long.</p></div></div>
+</div></div></section>
+<section id="gallery"><div class="inner"><div class="eyebrow">Little pieces of our real world</div><h2>Our memories deserve<br><em>a place of their own.</em></h2><p>Tap each frame and add a photo from your journey. A real picture can say what a hundred decorative details cannot.</p><div class="gallery"><div class="photo" id="photoOne"><div class="placeholder">Your first favourite photo</div><small>A moment to keep</small></div><div class="photo" id="photoTwo"><div class="placeholder">A photo of Affrodia</div><small>My beautiful girl</small></div><div class="photo" id="photoThree"><div class="placeholder">A photo of us</div><small>Two hearts · One story</small></div></div></div></section>
+<section id="poetry"><div class="inner"><div class="center"><div class="eyebrow">A few things my heart writes for you</div><h2>Because you deserve<br><em>to be loved in words, too.</em></h2></div><div class="poem-grid">
+<div class="poem-card"><div class="label">01 · When I miss you</div><div class="verse">“Faasle chahe jitne bhi hon,<br>mera dil tum tak aa hi jaata hai…<br>main duniya mein kahin bhi rahun,<br>mera sukoon tum mein mil jaata hai.”</div></div>
+<div class="poem-card"><div class="label">02 · When you smile</div><div class="verse">“Tumhari hansi koi aam hansi nahi,<br>mere din ka sabse haseen hissa hai…<br>tum muskura do toh lagta hai,<br>jaise rab ne mujhe phir se khushi di hai.”</div></div>
+<div class="poem-card"><div class="label">03 · When I say you're beautiful</div><div class="verse">“Husn sirf chehre mein hota toh<br>chaand sabse khoobsurat hota…<br>tumhari rooh ki narmi ne jaana,<br>tumhe mere liye itna khaas banaya.”</div></div>
+<div class="poem-card"><div class="label">04 · When I think of forever</div><div class="verse">“Mujhe har roz naya jahaan nahi chahiye,<br>bas har subah tumhara naam ho…<br>har mushkil mein tumhara haath ho,<br>aur har kal mein humara saath ho.”</div></div>
+<div class="poem-card"><div class="label">05 · My quiet prayer</div><div class="verse">“Rab se bas itni si guzarish hai,<br>tumhari aankhon mein nami kam rahe…<br>khushiyan tumhare ghar ka raasta jaanein,<br>aur tumhara dil hamesha mehfooz rahe.”</div></div>
+<div class="poem-card"><div class="label">06 · My promise</div><div class="verse">“Main har din perfect nahi ho paaunga,<br>par har din tumhe chunna chaahunga…<br>kabhi lafzon se, kabhi khamoshi se,<br>main tumhara saath nibhaana chaahunga.”</div></div>
+</div></div></section>
+<section id="garden"><div class="inner center"><div class="eyebrow">A garden for my favourite girl</div><h2>If love could grow flowers,<br><em>this would be your garden.</em></h2><div class="flowerline">🌹 🌷 🌸 🪷 🌼</div><p>One rose for the first time you made me smile. One tulip for every sweet conversation. One flower for every call that made the distance disappear for a while. And an endless garden for all the beautiful days still waiting for us.</p><p>I hope you never forget how worthy you are of tenderness. I hope the world treats your heart gently. I hope your dreams grow bigger, your worries grow smaller, and you always find a reason to smile. You deserve to feel like the most loved girl in the world — not only today, but on ordinary Tuesdays, quiet evenings, and every day in between.</p><div class="quote" style="color:#9e5d6d">“Tum phoolon se bhi zyada naazuk nahi,<br>tum unse zyada khoobsurat ho…<br>kyunki phool toh bas khilte hain,<br>tum kisi ki poori duniya khila deti ho.”</div></div></section>
+<section id="letter"><div class="inner"><div class="paper"><div class="eyebrow">A letter I wish I could place in your hands</div><h2>My beloved<br>Affrodia,</h2>
+<p>I sometimes think about how strange and beautiful our beginning was. If that advertisement had never appeared, if I had never installed that app, if I had closed it before finding you — I might never have known the person who would become so important to me.</p>
+<p>You came into my life without a grand entrance. You were simply a girl I met while looking for someone to talk to. But slowly, your messages became something I waited for. Your voice became familiar comfort. Your face on a video call became a little piece of home. And your good mornings and good nights became small moments I never wanted to take for granted.</p>
+<p>I know I have a past. I know life is not always easy, and I know love is not made only of beautiful words. It is also patience, honesty, understanding, forgiveness, effort, and choosing each other when the day is ordinary. I want to keep learning how to love you better — not just in grand gestures, but in the way I listen, the way I respect your feelings, and the way I show up for us.</p>
+<p>I wish I could be beside you right now, bring you flowers myself, look into your eyes, and tell you without a screen between us how precious you are to me. Until that day, let these words carry a little of what my arms cannot yet hold.</p>
+<p>Please never think you are difficult to love, or that you have to be perfect to deserve affection. You don't. I want you on your happy days and your tired days, when you feel confident and when you need reassurance. I want to celebrate your wins, listen to your worries, laugh at silly things with you, and make a thousand ordinary memories together.</p>
+<p>Thank you for being Affrodia. Thank you for coming into my life. Thank you for making a boy who once carried so much quietness look forward to tomorrow with a little more light.</p>
+<p>I am proud to call you my wife. And I hope, every day, I make you feel as lucky and loved as I feel.</p>
+<div class="signature">With all my heart, Ajay ♡</div></div></div></section>
+<section id="promise"><div class="inner center"><div class="eyebrow">The night our story became a promise</div><h2>One date.<br><em>One forever.</em></h2><div class="wedding-date">21 February 2026</div><div class="wedding-time">12 : 49 AM</div><p style="margin:35px auto">At 12:49 AM, you married online and became husband and wife. The world may see a date and a time. For us, it is the moment our story took another name: commitment. A promise to keep choosing one another, even with miles between us.</p><div class="quote" style="color:#9e5d6d">“Us raat ek naya rishta nahi,<br>meri har aane wali subah tumhare naam hui…<br>dooriyon ke beech bhi, meri jaan,<br>meri duniya tumse mukammal hui.”</div><div style="font-size:54px;margin-top:25px">💍 🤍 🌹</div></div></section>
+<section id="future"><div class="inner center"><div class="eyebrow">Our next chapter is waiting</div><h2>My favourite place<br><em>will always be with you.</em></h2><p>Maybe one day we will look back at the distance and smile at how far we travelled to reach the same place. Maybe we will tell this story while sitting side by side, with no call to end and no screen to say goodnight through.</p><p>Until then, I want to keep building a life with you in the ways we can today — with patience, little surprises, honest conversations, laughter, and a love that keeps growing.</p><div class="quote">“Agar zindagi dobara wahi mod laaye,<br>main phir tum tak hi aaunga…<br>Random Chat ke us ek pal ko,<br>har janam apni kahaani banaunga.”</div><h3 style="margin:35px 0 20px;color:#f0c9b8">Thank you for coming into my life, Affrodia.</h3><div style="font-size:42px;margin-bottom:25px">❤️</div><a class="btn" href="#hero">Begin our story again ↗</a></div></section>
+
+<section id="chapters" class="storybook"><div class="inner">
+ <div class="section-kicker">A few more pages from our little book</div>
+ <h2>Not just how we met.<br><em>How you became my home.</em></h2>
+ <p>Our story deserves more than a timeline. It deserves the tiny feelings between the milestones — the waiting, the smiling at a screen, the comfort of hearing a familiar voice, and the way one person can quietly become part of every ordinary day.</p>
+ <div class="chapter-grid">
+  <article class="chapter"><div class="num">CHAPTER 01 · THE UNEXPECTED</div><h3>A boy who wasn't looking for a fairytale</h3><p>There was a boy in Nepal who had studied in Canada and returned home carrying chapters of life he rarely spoke about. He had known difficult moments. He wasn't searching for a perfect story or making plans to fall in love. Then an ordinary advertisement appeared — Random Chat. He installed an app, expecting perhaps a passing conversation. Life, meanwhile, had a much sweeter plot in mind.</p></article>
+  <article class="chapter"><div class="num">CHAPTER 02 · THE HELLO</div><h3>A stranger with a familiar feeling</h3><p>Among all the faces and conversations, there was a girl from India. Her name was Affrodia. At first, you were two strangers talking through a screen. No grand music, no movie scene — just words, curiosity, and conversations that felt nice enough to make you return. Sometimes the beginning of forever looks wonderfully ordinary.</p></article>
+  <article class="chapter"><div class="num">CHAPTER 03 · THE LITTLE WAIT</div><h3>When a notification became a smile</h3><p>After a few days, Ajay asked for your WhatsApp number. A small question opened a bigger door. There was now another place to talk, another way to share the day. Slowly, a message was no longer just a message. It was something to look forward to. A name lighting up the phone could change the mood of an entire evening.</p></article>
+  <article class="chapter"><div class="num">CHAPTER 04 · THE BRAVE QUESTION</div><h3>One week, one honest feeling</h3><p>After a week of talking, Ajay proposed. Maybe the words came with nervousness; maybe the heart had already said them a hundred times. And then you became a couple. The story had crossed a line neither of you could have predicted when you first met as strangers.</p></article>
+  <article class="chapter"><div class="num">CHAPTER 05 · CLOSER, EVEN FROM FAR AWAY</div><h3>From text to voice to your eyes</h3><p>Messages became audio calls. A voice began to feel familiar, and a video call made the distance seem a little less powerful. You could see expressions, smiles, and the little things a text cannot carry. The screen was still between you, but it was no longer the whole story. It was simply the bridge.</p></article>
+  <article class="chapter"><div class="num">CHAPTER 06 · THE EVERYDAY MAGIC</div><h3>Good morning, my favourite person</h3><p>You became each other's good morning and good night. There is something beautiful about being remembered at the beginning and end of a day. Not every love story is made of fireworks. Some are made of sleepy messages, checking in, sharing silly thoughts, and quietly asking, “Have you eaten?”</p></article>
+ </div>
+</div></section>
+
+<section id="little-things"><div class="inner center">
+ <div class="eyebrow">The tiny things that are actually huge</div>
+ <h2>Love lives in the<br><em>little details, too.</em></h2>
+ <p>It is in the way a conversation stretches longer than planned. In the pause before ending a call. In the smile that appears for no reason because a certain person crossed your mind. It is in remembering what makes the other person happy — and caring about what makes their heart heavy.</p>
+ <div class="promise-list">
+  <div class="promise-item"><b>Your voice</b><span>A little piece of comfort that can travel across borders.</span></div>
+  <div class="promise-item"><b>Your messages</b><span>Small lines on a screen, carrying more warmth than they know.</span></div>
+  <div class="promise-item"><b>Your smile</b><span>One of my favourite reasons to forget a difficult day.</span></div>
+  <div class="promise-item"><b>Our calls</b><span>Proof that distance can be real and closeness can be real, too.</span></div>
+  <div class="promise-item"><b>Our silly talks</b><span>Because being in love should also mean being best friends.</span></div>
+  <div class="promise-item"><b>Our tomorrow</b><span>A thousand ordinary moments we have not lived yet.</span></div>
+ </div>
+</div></section>
+
+<section id="poetry-more"><div class="inner">
+ <div class="center"><div class="eyebrow">Three languages · One heart</div><h2>For you, in every<br><em>language I can love in.</em></h2>
+ <p>Some feelings arrive in English, some sound softer in Hindi, and some seem to belong to the mountains. So here are a few more lines — from my heart to yours.</p></div>
+ <div class="poem-grid">
+  <div class="poem-card"><div class="label">ENGLISH · THE WAY YOU ARRIVED</div><div class="verse">I wasn't waiting for a miracle,<br>or searching for a sign above;<br>then one ordinary evening,<br>the world introduced me to your love.<br><br>You didn't promise me the stars,<br>you simply made the dark feel kind;<br>and now, in every future I imagine,<br>your hand is resting next to mine.</div></div>
+  <div class="poem-card"><div class="label">ENGLISH · ACROSS THE DISTANCE</div><div class="verse">If miles could measure what you mean,<br>the map would never tell the truth;<br>for every road between our homes<br>is shorter than my thought of you.<br><br>Until the day no screen divides us,<br>I'll meet you where our voices start;<br>you may be far from where I stand,<br>but never far from where you are in my heart.</div></div>
+  <div class="poem-card"><div class="label">HINDI · MERI DUA</div><div class="verse">तेरी हँसी से सुबह मेरी रोशन हो,<br>तेरे सपनों का हर रास्ता आसान हो।<br>तुझे कभी खुद को कम समझना न पड़े,<br>तेरे हिस्से में हमेशा प्यार और सम्मान हो।<br><br>मैं हर दर्द मिटा दूँ, ऐसा वादा नहीं,<br>पर हर मुश्किल में साथ रहूँगा ज़रूर।<br>तेरे हाथ में हाथ हो जब भी सफ़र कठिन हो,<br>हम मिलकर ढूँढ लेंगे मंज़िल का नूर।</div></div>
+  <div class="poem-card"><div class="label">HINDI · तुम मेरी कहानी हो</div><div class="verse">ना चाँद माँगा, ना सितारों की दुनिया,<br>बस तेरे साथ एक छोटी-सी दुनिया चाहिए।<br>जहाँ रूठना भी हो, मनाना भी हो,<br>और हर शाम तेरा मुस्कुराना चाहिए।<br><br>तू मिली तो किस्मत पर यक़ीन हुआ,<br>कि कुछ इत्तेफ़ाक़ भी ख़ास होते हैं।<br>कुछ लोग मिलते हैं बस मिलने के लिए,<br>और कुछ पूरी ज़िंदगी का एहसास होते हैं।</div></div>
+  <div class="poem-card"><div class="label">NEPALI · TIMI MERO MAYA</div><div class="verse">Timi tada bhaye pani, mutu najikai chha,<br>timro samjhanale mero din ujyaalo banauchha.<br>Yo bato jati lamo hos, ma parkhina sakchhu,<br>timro haaso ko lagi ma harek din muskurauna sakchhu.<br><br>Timi mero sapana matra hoina,<br>timi mero aaja ra bholi pani hau;<br>yo mutu le rojेको manche,<br>mero sabai bhanda pyaro kahani hau.</div></div>
+  <div class="poem-card"><div class="label">NEPALI · SANO KABITA</div><div class="verse">Phool jhai timro haaso fuli rahos,<br>jun jhai timro bato chamki rahos.<br>Dukha aaye ma sangai ubhिनेछु,<br>khusi aaye timrai haaso heri rahanechhu.<br><br>Harek bihani timro naam bata suru hos,<br>harek raat maya ko mitho kura hos;<br>janma jaha bhaye pani, mero ichchha eutai —<br>harek janma timrai saath hos.</div></div>
+ </div>
+ <p style="margin:30px auto 0;text-align:center;font-size:12px;color:#d9b7ad">Nepali poems are written in Romanized Nepali so they are easy to read and share.</p>
+</div></section>
+
+<section id="funny"><div class="inner center">
+ <div class="eyebrow">A very serious report about us (not serious at all)</div>
+ <h2>Officially diagnosed<br><em>with Affrodia-itis.</em></h2>
+ <p>Symptoms include smiling at the phone, checking messages with suspicious speed, missing someone who is technically only one video call away, and saying “good night” before somehow talking for another hour.</p>
+ <div class="laugh-line">“I used to have a normal phone battery. Then I met you. Now it works overtime.”</div>
+ <div class="chapter-grid" style="text-align:left">
+  <article class="chapter"><div class="num">FUN FACT 01</div><h3>Notification expert</h3><p>Ajay can identify one particular notification with absolutely no scientific evidence. Researchers are confused. The heart knows.</p></article>
+  <article class="chapter"><div class="num">FUN FACT 02</div><h3>Call-ending championship</h3><p>“Okay, bye.” “You go first.” “No, you.” Somehow the call continues. The world record remains unbroken.</p></article>
+  <article class="chapter"><div class="num">FUN FACT 03</div><h3>Long-distance chef</h3><p>Can send “Have you eaten?” from far away, but unfortunately cannot teleport with snacks. This is a serious technological problem.</p></article>
+  <article class="chapter"><div class="num">FUN FACT 04</div><h3>One-person audience</h3><p>Ajay's jokes may not make the whole world laugh. But if Affrodia laughs, the performance has received five stars.</p></article>
+ </div>
+ <div class="quote">“Tum meri favourite notification ho…<br>bas kabhi-kabhi reply late karke<br>meri patience ka practical test mat liya karo.” 😄</div>
+ <p style="margin:0 auto">And just so we're clear: you are allowed to steal my hoodies, my fries, and the blanket. But please return my heart occasionally. Actually, keep it. It has already chosen its home. ❤️</p>
+</div></section>
+
+<section id="promises"><div class="inner center">
+ <div class="eyebrow">Not perfect promises · Honest ones</div>
+ <h2>I cannot promise a perfect life.<br><em>I can promise to keep showing up.</em></h2>
+ <p>I want our love to feel safe, not like a test you have to pass. I want us to be able to speak honestly, disagree without becoming enemies, apologise when we are wrong, and celebrate each other's growth. I want you to keep being your own person, with your own dreams, friends, laughter, and light. I want to stand beside that light — never ask you to make it smaller.</p>
+ <div class="promise-list">
+  <div class="promise-item"><b>I will listen</b><span>Even when the words are difficult to say.</span></div>
+  <div class="promise-item"><b>I will respect you</b><span>Your feelings, your choices, your dreams, and your boundaries.</span></div>
+  <div class="promise-item"><b>I will keep laughing</b><span>Because love deserves silly moments and inside jokes.</span></div>
+  <div class="promise-item"><b>I will be honest</b><span>Not only when it is easy, but especially when it matters.</span></div>
+  <div class="promise-item"><b>I will keep learning</b><span>How to understand you better, every day.</span></div>
+  <div class="promise-item"><b>I will choose us</b><span>With patience, care, and actions — not words alone.</span></div>
+ </div>
+</div></section>
+
+<section id="surprise"><div class="inner center">
+ <div class="eyebrow">One last little secret</div>
+ <h2>Affrodia, there's<br><em>something I saved for you.</em></h2>
+ <p>Don't open it until you've read this far. Take a breath. Imagine I'm sitting beside you, holding your hand, and smiling because I finally found a way to say this properly.</p>
+ <div class="surprise-seal">💌</div>
+ <button class="btn filled" id="revealButton" type="button">Open your little surprise ♡</button>
+ <div class="reveal-note" id="revealNote">
+  <div class="eyebrow">Just between you and me</div>
+  <h3>My Affrodia, my favourite coincidence,</h3>
+  <p>If I could rewind time, I would visit that ordinary day in Nepal — not to change anything, but to tell that younger version of me: “Be patient. A beautiful person is going to enter your life in the most unexpected way. One day, a name will make you smile before you even open the message.”</p>
+  <p>And if I could visit the first day we talked, I would tell you: “Please remember this conversation. It may become one of the most precious beginnings of your life.”</p>
+  <p>I don't know every detail of the road ahead. But I know I want to keep discovering it with you. I want birthdays, random afternoons, sleepy calls, silly arguments that end in laughter, difficult days we face as a team, and peaceful nights when we don't need to say much at all.</p>
+  <p>You are not loved because you are perfect. You are loved because you are you. And I hope this little website reminds you that somewhere in this world, a heart is grateful that your path crossed his.</p>
+  <p><strong>Thank you for being my Affrodia. Thank you for choosing me. I love you — in the big moments, in the small moments, and in all the ordinary moments still waiting for us.</strong></p>
+  <div class="signature">Always yours, Ajay ♡</div>
+ </div>
+</div></section>
+
+<section id="finale"><div class="inner center">
+ <div class="ornament">❀ ✧ ❀</div><div class="eyebrow">And the story goes on</div>
+ <h2>To my wife, my best friend,<br><em>my favourite hello.</em></h2>
+ <p>From Nepal to India, from one random chat to a promise made at 12:49 AM — this is our story. It is not finished. It is still growing, still learning, still finding new ways to make each other smile.</p>
+ <div class="quote" style="color:#9e5d6d">“Jaba samma yo mutu dhadkinchha,<br>timro naam yesma gunjिरहनेछ…<br>hamro kahani ko harek panna ma,<br>maya ajhai naya hudai janechha.”</div>
+ <h3 style="color:#9c5b6a;margin:25px 0">Thank you for coming into my life, Affrodia.</h3>
+ <div style="font-size:48px">🌹 💍 ❤️</div><div class="ornament">❀ ✧ ❀</div>
+ <a class="btn" href="#hero">Read our story again ↗</a>
+</div></section>
+
+<footer>MADE WITH LOVE · AJAY & AFFRODIA · THE STORY IS STILL BEING WRITTEN</footer>
+<script>
+const petalHolder=document.getElementById('petals');for(let i=0;i<24;i++){let p=document.createElement('i');p.className='petal';p.style.left=Math.random()*100+'%';p.style.animationDuration=(14+Math.random()*18)+'s';p.style.animationDelay=(-Math.random()*30)+'s';p.style.opacity=.25+Math.random()*.35;petalHolder.appendChild(p)}
+function addPhoto(id){let inp=document.createElement('input');inp.type='file';inp.accept='image/*';inp.onchange=()=>{let f=inp.files[0];if(!f)return;let u=URL.createObjectURL(f),el=document.getElementById(id),small=el.querySelector('small')?.textContent||'A memory';el.innerHTML='<img src="'+u+'" alt="Personal memory"><small>'+small+'</small>'};inp.click()}
+['ajayPhoto','photoOne','photoTwo','photoThree'].forEach(id=>{let el=document.getElementById(id);el.addEventListener('click',()=>addPhoto(id))});
+document.getElementById('revealButton').addEventListener('click',()=>{
+ const note=document.getElementById('revealNote');
+ note.classList.add('open');
+ document.getElementById('revealButton').textContent='A little piece of my heart, opened ♡';
+ document.getElementById('revealButton').disabled=true;
+ note.scrollIntoView({behavior:'smooth',block:'center'});
+});
+window.addEventListener('scroll',()=>{let max=document.documentElement.scrollHeight-innerHeight;document.getElementById('progress').style.width=(max?scrollY/max*100:0)+'%'},{passive:true});
+</script>
+</body></html>
